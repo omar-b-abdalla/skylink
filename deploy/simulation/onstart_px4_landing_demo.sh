@@ -85,7 +85,7 @@ apt-get install -y --no-install-recommends \
 reset_environment_file
 
 rm -rf /opt/skylink2
-git clone --depth 1 https://github.com/Drob99/skylink.git /opt/skylink2
+git clone --depth 1 https://github.com/omar-b-abdalla/skylink.git /opt/skylink2
 mkdir -p /opt/skylink2/artifacts/demo
 
 write_status px4_clone 'cloning PX4-Autopilot v1.14.3'
